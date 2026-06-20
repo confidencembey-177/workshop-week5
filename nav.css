@@ -1,0 +1,22 @@
+.flex-container{ 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: bisque;
+    padding: 10px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+   gap: 20px;
+} 
+.nav-links li a {
+    color: white;
+    text-decoration: none;
+     font-weight: bold;
+}
+.nav-links li a:hover {
+    color: #add;
+
+}
